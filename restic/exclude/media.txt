@@ -1,4 +1,4 @@
-/llama/models
-/jellyfin/media/movies
-/qbittorrent/downloads
-/seaweedfs
+llama/models
+jellyfin/media/movies
+qbittorrent/downloads
+seaweedfs
