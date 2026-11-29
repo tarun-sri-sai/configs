@@ -1,3 +1,4 @@
 /llama/models
 /jellyfin/media/movies
+/qbittorrent/downloads
 /seaweedfs
