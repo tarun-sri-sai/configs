@@ -39,7 +39,7 @@
     "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "css.lint.unknownAtRules": "ignore",
-  "dcrypt.gpgKeyId": "0C3A452F8D7AF2C7D70ACC83C88A3C2980E6ADCE",
+  "dcrypt.gpgKeyId": "E47247F02AA13CE1029ED5903279A9AC6A2C2321",
   "dcrypt.useGpgKey": true,
   "editor.acceptSuggestionOnCommitCharacter": false,
   "editor.fontFamily": "'JetBrainsMono Nerd Font', Consolas, 'Courier New', monospace",
