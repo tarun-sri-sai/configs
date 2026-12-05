@@ -1,9 +1,6 @@
 <?xml version="1.0"?>
-<root version="6" type="3" timestamp="1794403615">
+<root version="6" type="3" timestamp="1796441165">
   <apps>
-    <item path="%ALLUSERSPROFILE%\microsoft\windows defender\platform\4.18.26080.4-0\mpcmdrun.exe" timestamp="1790305829" is_silent="true"/>
-    <item path="%ALLUSERSPROFILE%\microsoft\windows defender\platform\4.18.26080.4-0\mpdefendercoreservice.exe" timestamp="1789791432" is_silent="true"/>
-    <item path="%ALLUSERSPROFILE%\microsoft\windows defender\platform\4.18.26080.4-0\msmpeng.exe" timestamp="1789791232" is_silent="true"/>
     <item path="%ALLUSERSPROFILE%\microsoft\windows defender\platform\4.18.26090.9-0\mpcmdrun.exe" timestamp="1792728689" is_silent="true"/>
     <item path="%ALLUSERSPROFILE%\microsoft\windows defender\platform\4.18.26090.9-0\mpdefendercoreservice.exe" timestamp="1792468265" is_silent="true"/>
     <item path="%ALLUSERSPROFILE%\microsoft\windows defender\platform\4.18.26090.9-0\msmpeng.exe" timestamp="1792472738" is_silent="true"/>
@@ -12,8 +9,7 @@
     <item path="%ALLUSERSPROFILE%\microsoft\windows defender\platform\4.18.26100.4-0\msmpeng.exe" timestamp="1793537960" is_silent="true"/>
     <item path="%APPDATA%\zoom\bin\zoom.exe" timestamp="1792415504" is_enabled="true"/>
     <item path="%ProgramFiles% (x86)\common files\steam\steamservice.exe" timestamp="1790522727" is_enabled="true"/>
-    <item path="%ProgramFiles% (x86)\google\googleupdater\152.0.7933.0\updater.exe" timestamp="1789100862" is_silent="true"/>
-    <item path="%ProgramFiles% (x86)\google\googleupdater\157.0.8089.0\updater.exe" timestamp="1792728382" is_silent="true"/>
+    <item path="%ProgramFiles% (x86)\google\googleupdater\159.0.8140.0\updater.exe" timestamp="1795400243" is_silent="true"/>
     <item path="%ProgramFiles% (x86)\lenovo\system update\tvsukernel.exe" timestamp="1783651966" is_silent="true"/>
     <item path="%ProgramFiles% (x86)\lenovo\vantageservice\5.1.2606.17\configserviceagent.exe" timestamp="1783567390" is_silent="true"/>
     <item path="%ProgramFiles% (x86)\lenovo\vantageservice\5.1.2606.17\lenovovantage-(genericmessagingaddin).exe" timestamp="1783689338" is_silent="true"/>
@@ -42,6 +38,7 @@
     <item path="%ProgramFiles% (x86)\microsoft visual studio\installer\setup.exe" timestamp="1784077480" is_enabled="true"/>
     <item path="%ProgramFiles% (x86)\microsoft\edge\application\msedge.exe" timestamp="1783565200" is_enabled="true"/>
     <item path="%ProgramFiles% (x86)\microsoft\edgeupdate\microsoftedgeupdate.exe" timestamp="1783652219" is_enabled="true"/>
+    <item path="%ProgramFiles% (x86)\microsoft\edgewebview\application\158.0.4370.45\msedgewebview2.exe" timestamp="1795844536" is_silent="true"/>
     <item path="%ProgramFiles% (x86)\mozilla maintenance service\maintenanceservice.exe" timestamp="1783735905" is_silent="true"/>
     <item path="%ProgramFiles%\bitwarden\bitwarden.exe" timestamp="1790480112" is_enabled="true"/>
     <item path="%ProgramFiles%\dotnet\dotnet.exe" timestamp="1784082128" is_enabled="true"/>
@@ -58,6 +55,8 @@
     <item path="%ProgramFiles%\rancher desktop\resources\resources\win32\internal\host-switch.exe" timestamp="1789227012" is_enabled="true"/>
     <item path="%ProgramFiles%\ruxim\ruximics.exe" timestamp="1783745996" is_silent="true"/>
     <item path="%ProgramFiles%\simplewall\simplewall.exe" timestamp="1775273539" is_undeletable="true" is_enabled="true"/>
+    <item path="%ProgramFiles%\tailscale\tailscale-ipn.exe" timestamp="1795921233" is_enabled="true"/>
+    <item path="%ProgramFiles%\tailscale\tailscaled.exe" timestamp="1795921219" is_enabled="true"/>
     <item path="%ProgramFiles%\trivy\trivy.exe" timestamp="1792032933" is_enabled="true"/>
     <item path="%ProgramFiles%\windowsapps\19453.net.rufus_4.15.2396.0_x64__y8nh7bq2a8dtt\rufus\rufus.exe" timestamp="1786973469" is_silent="true"/>
     <item path="%ProgramFiles%\windowsapps\microsoft.6365217ce6eb4_102.2608.18002.0_x64__8wekyb3d8bbwe\microsoftsecurityapp\microsoftsecurityapp.exe" timestamp="1791470481" is_silent="true"/>
@@ -91,6 +90,7 @@
     <item path="%SystemRoot%\system32\openssh\sshd.exe" timestamp="1784564844" is_silent="true"/>
     <item path="%SystemRoot%\system32\rundll32.exe" timestamp="1783652236" is_silent="true"/>
     <item path="%SystemRoot%\system32\runtimebroker.exe" timestamp="1784984488" is_silent="true"/>
+    <item path="%SystemRoot%\system32\ruxim\ruximih.exe" timestamp="1795905647" is_silent="true"/>
     <item path="%SystemRoot%\system32\sihclient.exe" timestamp="1783651997" is_silent="true"/>
     <item path="%SystemRoot%\system32\smartscreen.exe" timestamp="1784252335" is_enabled="true"/>
     <item path="%SystemRoot%\system32\SppExtComObj.exe" timestamp="1775273539" is_undeletable="true"/>
@@ -98,6 +98,7 @@
     <item path="%SystemRoot%\system32\taskhostw.exe" timestamp="1783565962" is_silent="true"/>
     <item path="%SystemRoot%\systemapps\microsoft.windows.startmenuexperiencehost_cw5n1h2txyewy\startmenuexperiencehost.exe" timestamp="1783909904" is_silent="true"/>
     <item path="%SystemRoot%\systemapps\microsoftwindows.client.cbs_cw5n1h2txyewy\crossdeviceresume.exe" timestamp="1783746044" is_silent="true"/>
+    <item path="%SystemRoot%\systemapps\microsoftwindows.client.cbs_cw5n1h2txyewy\softlandingtask\softlandingtask.exe" timestamp="1795841979" is_silent="true"/>
     <item path="%SystemRoot%\systemapps\microsoftwindows.client.cbs_cw5n1h2txyewy\textinputhost.exe" timestamp="1787274182" is_silent="true" is_enabled="true"/>
     <item path="%SystemRoot%\syswow64\windowspowershell\v1.0\powershell.exe" timestamp="1783735448" is_silent="true"/>
     <item path="%SystemRoot%\uus\amd64\waasmedicagent.exe" timestamp="1787437361" is_silent="true"/>
@@ -109,18 +110,22 @@
     <item path="%USERPROFILE%\appdata\local\microsoft\winget\packages\ar51an.iperf3_microsoft.winget.source_8wekyb3d8bbwe\iperf3.exe" timestamp="1786901107" is_enabled="true"/>
     <item path="%USERPROFILE%\appdata\local\microsoft\winget\packages\aria2.aria2_microsoft.winget.source_8wekyb3d8bbwe\aria2-1.37.0-win-64bit-build1\aria2c.exe" timestamp="1786293326" is_enabled="true"/>
     <item path="%USERPROFILE%\appdata\local\microsoft\winget\packages\isc.bind_microsoft.winget.source_8wekyb3d8bbwe\dig.exe" timestamp="1787745010" is_enabled="true"/>
+    <item path="%USERPROFILE%\appdata\local\microsoft\winget\packages\jesseduffield.lazygit_microsoft.winget.source_8wekyb3d8bbwe\lazygit.exe" timestamp="1794626964" is_enabled="true"/>
+    <item path="%USERPROFILE%\appdata\local\nvm\nvm.exe" timestamp="1794537158" is_enabled="true"/>
     <item path="%USERPROFILE%\appdata\local\nvm\v24.18.0\node.exe" timestamp="1784335459" is_enabled="true"/>
-    <item path="%USERPROFILE%\appdata\local\programs\microsoft vs code\a717861c07\resources\app\node_modules.asar.unpacked\@github\copilot-sdk-win32-x64\prebuilds\win32-x64\copilot-runtime.exe" timestamp="1794403562" is_silent="true"/>
+    <item path="%USERPROFILE%\appdata\local\nvm\v24.22.3\node.exe" timestamp="1794537647" is_silent="true" is_enabled="true"/>
+    <item path="%USERPROFILE%\appdata\local\programs\gimp 3\bin\gimp-3.exe" timestamp="1796051593" is_silent="true"/>
     <item path="%USERPROFILE%\appdata\local\programs\microsoft vs code\code.exe" timestamp="1783565260" is_enabled="true"/>
+    <item path="%USERPROFILE%\appdata\local\programs\microsoft vs code\fd90a6deb0\resources\app\node_modules.asar.unpacked\@microsoft\copilot-sdk-win32-x64\prebuilds\win32-x64\copilot-runtime.exe" timestamp="1796220434" is_silent="true"/>
     <item path="%USERPROFILE%\appdata\local\programs\proton authenticator\proton-authenticator.exe" timestamp="1789221636" is_enabled="true"/>
     <item path="%USERPROFILE%\appdata\local\puccinialin\puccinialin\cache\rustup-init\rustup-init.exe" timestamp="1783689485"/>
     <item path="%USERPROFILE%\downloads\bitwarden-installer-2026.9.0.exe" timestamp="1790480001"/>
     <item path="%USERPROFILE%\downloads\setup-x86_64.exe" timestamp="1787298503"/>
     <item path="CryptSvc" timestamp="1711956444" is_undeletable="true"/>
-    <item path="D:\program files (x86)\gnupg\bin\dirmngr.exe" timestamp="1786899084" is_enabled="true"/>
     <item path="D:\program files (x86)\nmap\nmap.exe" timestamp="1789184644" is_enabled="true"/>
     <item path="D:\program files (x86)\winscp\winscp.exe" timestamp="1790408291" is_enabled="true"/>
     <item path="D:\program files\amazon\awscliv2\aws.exe" timestamp="1787070780" is_enabled="true"/>
+    <item path="D:\program files\android sdk platform tools\adb.exe" timestamp="1794405220" is_enabled="true"/>
     <item path="D:\program files\android\android studio\bin\studio64.exe" timestamp="1784451667" is_enabled="true"/>
     <item path="D:\program files\android\android studio\jbr\bin\java.exe" timestamp="1784451513" is_enabled="true"/>
     <item path="D:\program files\anydesk\anydesk.exe" timestamp="1784042864" is_enabled="true"/>
@@ -136,20 +141,18 @@
     <item path="D:\program files\microsoft visual studio\18\community\common7\ide\devenv.exe" timestamp="1784781507" is_enabled="true"/>
     <item path="D:\program files\microsoft visual studio\18\community\common7\ide\vsngenrunner.exe" timestamp="1784781723" is_silent="true"/>
     <item path="D:\program files\microsoft visual studio\18\community\common7\servicehub\hosts\servicehub.host.extensibility.amd64\net10.0-windows10.0.19041.0\devhub.exe" timestamp="1784781569" is_silent="true"/>
-    <item path="D:\program files\microsoft visual studio\18\community\vc\tools\msvc\14.51.36231\bin\hostx64\x64\vctip.exe" timestamp="1790404214" is_silent="true"/>
     <item path="D:\program files\mitmproxy\bin\mitmweb.exe" timestamp="1785297851" is_enabled="true"/>
+    <item path="D:\program files\moonlight game streaming\moonlight.exe" timestamp="1795919067" is_enabled="true"/>
     <item path="D:\program files\nextcloud\nextcloud.exe" timestamp="1787926549" is_enabled="true"/>
     <item path="D:\program files\obs-studio\bin\64bit\obs64.exe" timestamp="1791708979" is_silent="true"/>
     <item path="D:\program files\processexplorer\procexp64.exe" timestamp="1789183327" is_enabled="true"/>
     <item path="D:\program files\python311\python.exe" timestamp="1783747580" is_enabled="true"/>
     <item path="D:\program files\restic\restic.exe" timestamp="1783695054" is_enabled="true"/>
+    <item path="D:\program files\rustdesk\rustdesk.exe" timestamp="1794934894" is_enabled="true"/>
     <item path="D:\program files\steam\bin\cef\cef.win64\steamwebhelper.exe" timestamp="1790522730" is_enabled="true"/>
     <item path="D:\program files\steam\steam.exe" timestamp="1790522732" is_enabled="true"/>
     <item path="D:\program files\steam\steamapps\common\wallpaper_engine\bin\wallpaperui.exe" timestamp="1790523096" is_enabled="true"/>
     <item path="D:\program files\sysinternalssuite\autoruns64.exe" timestamp="1785986976" is_silent="true"/>
-    <item path="D:\program files\tailscale\tailscale-ipn.exe" timestamp="1783565220" is_enabled="true"/>
-    <item path="D:\program files\tailscale\tailscale.exe" timestamp="1785861923" is_enabled="true"/>
-    <item path="D:\program files\tailscale\tailscaled.exe" timestamp="1783565196" is_enabled="true"/>
     <item path="D:\program files\trid\trid.exe" timestamp="1787298455" is_silent="true"/>
     <item path="D:\program files\videolan\vlc\vlc.exe" timestamp="1784473270" is_enabled="true"/>
     <item path="D:\program files\vs revo group\revo uninstaller\revounin.exe" timestamp="1786292722" is_silent="true"/>
