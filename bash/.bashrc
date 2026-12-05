@@ -135,7 +135,11 @@ export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
 
 # initialize environment variables
-[ -f ~/.env ] && source ~/.env
+if [ -f ~/.env ]; then
+    set -a
+    source ~/.env
+    set +a
+fi
 
 # zoxide config (always initialize zoxide at the end of the file)
 eval "$(zoxide init bash)"
