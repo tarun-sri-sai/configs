@@ -125,10 +125,17 @@ alias pod-st='podman stats --no-stream --no-reset --format "table {{.ID}}\t{{.Na
 alias txss='tmux -u new-session -As default'
 
 # compare files with their .example counterparts
-alias exdiff='find -type f -name "*.example" -print0 | xargs -0 -I {} sh -c '\''diff -ruN "$1" "${1%.example}"'\'' _ {}'
+alias exdiff='find -type f -name "*.example" -exec bash -c '\''for file do delta "$file" "${file%.example}"; done'\'' _ {} +'
 
 # starship config
 eval $(starship init bash)
+
+# initialize environment variables
+if [ -f ~/.env ]; then
+    set -a
+    source ~/.env
+    set +a
+fi
 
 # zoxide config (always initialize zoxide at the end of the file)
 eval "$(zoxide init bash)"
