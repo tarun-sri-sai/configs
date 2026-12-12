@@ -98,5 +98,7 @@
   },
   "diffEditor.renderSideBySide": false,
   "diffEditor.hideOriginalLineNumbers": true,
-  "git.autofetch": "all"
+  "git.autofetch": "all",
+  "gitlens.ai.model": "vscode",
+  "gitlens.ai.vscode.model": "copilotcli:"
 }
