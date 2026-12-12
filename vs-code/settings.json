@@ -20,9 +20,6 @@
   "[markdown]": {
     "editor.defaultFormatter": "yzhang.markdown-all-in-one"
   },
-  "[plaintext]": {
-    "editor.wordWrap": "on"
-  },
   "[snippets]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
