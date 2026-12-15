@@ -141,5 +141,8 @@ if [ -f ~/.env ]; then
     set +a
 fi
 
+# set LANG to a utf-8 locale (btop fails otherwise)
+export LANG='C.utf8'
+
 # zoxide config (always initialize zoxide at the end of the file)
 eval "$(zoxide init bash)"
