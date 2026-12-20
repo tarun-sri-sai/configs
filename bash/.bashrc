@@ -146,3 +146,6 @@ export LANG='C.utf8'
 
 # zoxide config (always initialize zoxide at the end of the file)
 eval "$(zoxide init bash)"
+
+# direnv config (it goes below zoxide)
+eval "$(direnv hook bash)"
