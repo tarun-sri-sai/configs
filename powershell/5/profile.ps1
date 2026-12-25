@@ -8,7 +8,3 @@ function txss {
 
 # zoxide config (always initialize zoxide at the end of the file)
 Invoke-Expression (& { (zoxide init powershell | Out-String) })
-
-# direnv config (it goes below zoxide)
-$env:HOME = $env:USERPROFILE
-Invoke-Expression "$(direnv hook powershell)"
