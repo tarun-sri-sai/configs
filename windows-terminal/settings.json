@@ -104,6 +104,12 @@
         "hidden": false,
         "name": "Developer PowerShell for VS 18",
         "source": "Windows.Terminal.VisualStudio"
+      },
+      {
+        "guid": "{bfe911f6-ea88-5e0f-83d1-6973c9dcbe7f}",
+        "hidden": false,
+        "name": "Debian",
+        "source": "Microsoft.WSL"
       }
     ]
   },
