@@ -117,8 +117,6 @@ export PATH="/opt/nvim:$PATH"
 
 # podman aliases
 alias pod-ps='podman ps --format "table {{.ID}}\t{{.Status}}\t{{.Names}}\t{{.Image}}"'
-alias pod-cb='docker compose config > compose.rendered.yaml'
-alias pod-cp='podman-compose -f compose.rendered.yaml'
 alias pod-st='podman stats --no-stream --no-reset --format "table {{.ID}}\t{{.Name}}\t{{.CPUPerc}}\t{{.MemUsage}}\t{{.MemPerc}}"'
 
 # tmux config
