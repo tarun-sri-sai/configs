@@ -13,29 +13,6 @@ Run all Git commands from the worktree. Never commit in `/repos/<repo>`.
 git push origin $(git branch --show-current)
 ```
 
-If SSH fails because `/root/.ssh/config` or the key has unsafe permissions and the filesystem is read-only, copy the key to a private temp location and use a clean SSH config:
-
-```sh
-cp /root/.ssh/id_ed25519 /tmp/opencode/id_ed25519
-chmod 600 /tmp/opencode/id_ed25519
-
-GIT_SSH_COMMAND='ssh -F /dev/null \
-  -i /tmp/opencode/id_ed25519 \
-  -o IdentitiesOnly=yes \
-  -o UserKnownHostsFile=/root/.ssh/known_hosts \
-  -o StrictHostKeyChecking=accept-new' \
-  git push origin $(git branch --show-current)
-
-rm -f /tmp/opencode/id_ed25519
-```
-
-If the repo has Git LFS hooks but `git-lfs` is not installed, the push fails silently with `failed to push some refs`. Bypass the missing hook for that push:
-
-```sh
-GIT_SSH_COMMAND='...' \
-git -c core.hooksPath=/dev/null push origin $(git branch --show-current)
-```
-
 ## 2. Create the pull request
 
 Check whether a PR already exists, then create one if not. Use the GitHub MCP tools from `execute`:
